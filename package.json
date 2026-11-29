@@ -55,6 +55,9 @@
         "nanoid": "^3.3.18",
         "@esbuild-kit/core-utils": {
             "esbuild": "^0.25.4"
+        },
+        "archiver": {
+            "readdir-glob": "^4.0.0"
         }
     },
     "dependencies": {
